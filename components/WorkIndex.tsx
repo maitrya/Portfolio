@@ -68,7 +68,7 @@ export default function WorkIndex({ onOpenSheet }: WorkIndexProps) {
       <div className="sec-head">
         <div>
           <div className="label">02 &mdash; Selected work</div>
-          <h2>A research index &mdash; nineteen projects, by domain.</h2>
+          <h2>A research index &mdash; twenty projects, by domain.</h2>
         </div>
         <div className="count">
           {shown} of {total} showing

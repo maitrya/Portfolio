@@ -22,6 +22,7 @@ export const SLUG_MAP: Record<string, string> = {
   "SI / 17": "ai-job-search-pipeline",
   "SI / 18": "ai-derivatives-trading-platform",
   "SI / 19": "ethics-of-ai-in-finance",
+  "SI / 20": "fintech-open-banking-apis",
   "EX / 01": "prepped-talent-ai-consultant",
   "EX / 02": "afterprime-trading-operations",
   "EX / 03": "independent-quant-trader",

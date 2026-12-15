@@ -54,7 +54,7 @@ export const DATA: ProjectItem[] = [
     org: "M&A valuation case · ASX dairy / consumer staples",
     year: "2024",
     desc: "Full bid-price recommendation on Saputo's acquisition of remaining WCB shares. DCF — FCFF projection, WACC ~5.15% from CAPM and after-tax cost of debt, explicit forecast plus terminal value — alongside relative-valuation cross-check on EV/EBITDA. Triangulated per-share range of $7.28–$7.73 (DCF) vs $4.90–$5.30 (comps); layered qualitative factors (China cap, sanctions, WCB position) to arrive at a $7.90 bid.",
-    links: [{ href: "https://www.canva.com/d/87SSC0ztY_tJ_0o", label: "View the deck", external: true }],
+    links: [{ href: "/assets/saputo-wcb-deck.pdf", label: "View the deck" }],
     tags: ["M&A", "DCF", "Comps", "WACC · CAPM", "ASX"],
   },
   {
@@ -68,7 +68,6 @@ export const DATA: ProjectItem[] = [
     desc: "Led a team of five through a full equity valuation on CSL Limited. Combined DCF and relative-valuation methodology with a 16-name biotech peer set (Novartis, Roche, AbbVie, Eli Lilly, Moderna, Gilead, Merck, Novo Nordisk and others) on EV/EBIT and EV/EBITDA. Sensitivity tables across WACC, terminal growth, and FCFF. Triangulated to a sell recommendation that beat market consensus by 5%. Built from FactSet fundamentals across nine years.",
     links: [
       { href: "/assets/csl-acv-report.pdf", label: "View the report" },
-      { href: "/assets/csl-acv-model.xlsx", label: "Open the valuation .xlsx" },
       { href: "/assets/csl-dcf.pdf", label: "View the DCF deck" },
       { href: "/assets/csl-dcf.xlsx", label: "Open the DCF .xlsx" },
     ],
@@ -195,7 +194,7 @@ export const DATA: ProjectItem[] = [
     org: "ESG investing · Listed funds",
     year: "2024",
     desc: "Two-fund analysis and capital-allocation recommendation across Australia's sustainable-investing universe. Compared BetaShares Global Sustainability Leaders (ETHI) against VanEck MSCI International Sustainable Equity (ESGI). Regional and sector concentration, risk-adjusted performance (Sharpe, Treynor, tracking error), and fee impact. Closed with a $10,000 ESGI allocation as the better-diversified, risk-adjusted-return option.",
-    links: [{ href: "https://www.canva.com/d/lEcG4E_PbO8MjGl", label: "View the deck", external: true }],
+    links: [{ href: "/assets/sustainable-etf-deck.pdf", label: "View the deck" }],
     tags: ["ESG", "ETF analysis", "Portfolio construction", "Risk-adjusted"],
   },
   {
@@ -207,7 +206,7 @@ export const DATA: ProjectItem[] = [
     org: "ESG / extractives · Industry analysis",
     year: "2024",
     desc: "ESG case for Dhupuma Plateau Bauxite Mine — first Indigenous-owned and operated mining venture on traditional Yolngu land. Environmental (low-impact surface mining, native-knowledge rehabilitation), Social (Gulkula Regional Training Centre, community self-sufficiency), Governance (Gumatj Corporation oversight, NLC engagement). Thesis: culturally-aligned, capital-light ESG holding inside a Rio Tinto sustainability allocation.",
-    links: [{ href: "https://www.canva.com/d/TirUDbSGLt90XZt", label: "View the deck", external: true }],
+    links: [{ href: "/assets/rio-tinto-gulkula-deck.pdf", label: "View the deck" }],
     tags: ["ESG", "Extractives", "Industry analysis", "Governance"],
   },
   {
@@ -275,6 +274,7 @@ export const DATA: ProjectItem[] = [
     org: "Applied AI venture concept · Pricing & hedging",
     year: "2025",
     desc: "End-to-end design of an AI-powered derivatives trading platform — combined ML (LSTM forecasting, Gradient Boosting), reinforcement learning for adaptive strategy selection, and quantum-computing (QAOA) overlays to optimise pricing and hedging across an instrument universe. 3-phase implementation roadmap and a financial model projecting $4.8M+ annual revenue. Benchmarked vs Bloomberg Terminal and Robinhood.",
+    links: [{ href: "/assets/exotic-options.pdf", label: "View the platform proposal" }],
     tags: ["Applied AI", "ML · LSTM", "Reinforcement learning", "QAOA", "Derivatives"],
   },
   {
@@ -288,6 +288,24 @@ export const DATA: ProjectItem[] = [
     desc: "Critical case-study analysis of AI deployments across three fintech archetypes: Next Insurance (insurtech underwriting automation), Bloomberg (BloombergGPT and NLP), and Betterment (robo-adviser portfolio optimisation and tax-loss harvesting). Examined algorithmic bias, data-privacy exposure, transparency, market-stability risk, and workforce displacement — proposed a governance framework anchored on explainable AI, diverse training data, regular bias audits, and human-in-the-loop oversight.",
     links: [{ href: "/assets/ethics-ai-finance.pdf", label: "View the essay" }],
     tags: ["Applied AI", "Insurtech", "Algorithmic bias", "AI governance", "Fintech"],
+  },
+  {
+    kind: "si",
+    num: "SI / 20",
+    cat: "ai",
+    title: "Fintech · Open Banking & APIs for Financial Inclusion",
+    org: "Fintech research report · Banking APIs, regulation & strategy",
+    year: "2024",
+    thumb: "/assets/media/stats/fintech-apis.svg",
+    desc: "Research report on how APIs and open banking are reshaping financial services and widening financial inclusion. Case examples across Stripe (seven-line payments integration), M-Pesa (API-powered mobile banking for the unbanked) and Cred / Slice (digital wallets and micro-credit). SWOT of API-based banking, then a stakeholder matrix mapping objectives, risks and mitigations for banks, fintechs and regulators — from MFA and product differentiation to regulatory sandboxes, regtech, and GDPR / PSD2-style data-protection frameworks.",
+    extras: [
+      { label: "Case examples", text: "Stripe, M-Pesa, and Cred / Slice — how API-first design drives adoption and reaches the unbanked." },
+      { label: "SWOT", text: "Accessibility and speed vs cybersecurity risk, the digital divide, and regulatory loopholes." },
+      { label: "Stakeholder matrix", text: "Objectives, risks, and mitigations for banks, fintechs, and regulators." },
+      { label: "Regulation", text: "PSD2, GDPR, sandboxes, and regtech as the levers for secure, competitive open banking." },
+    ],
+    links: [{ href: "/assets/fintech-open-banking-report.pdf", label: "View the report" }],
+    tags: ["Fintech", "Open banking", "APIs", "Financial inclusion", "Regulation"],
   },
   {
     kind: "ex",
@@ -374,7 +392,7 @@ export const TICKER_ITEMS: [string, string, string][] = [
   ["Sharpe lift", "18%", "quant book"],
   ["Risk cut", "55%", "jet-fuel hedge"],
   ["CSL outperf", "5%", "vs consensus"],
-  ["Projects", "19", "selected work"],
+  ["Projects", "20", "selected work"],
   ["Cycle time", "-50%", "Afterprime ops"],
   ["Roles", "7", "industry tenures"],
 ];
