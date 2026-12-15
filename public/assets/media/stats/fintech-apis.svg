@@ -1,0 +1,34 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg-fintech-apis" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0c"/>
+      <stop offset="1" stop-color="#15151a"/>
+    </linearGradient>
+    <pattern id="dots-fintech-apis" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#d4a847" fill-opacity="0.10"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-fintech-apis)"/>
+  <rect x="460" y="80" width="280" height="440" fill="url(#dots-fintech-apis)"/>
+  <g stroke="#d4a847" stroke-opacity="0.3" stroke-width="1.2" fill="none">
+    <line x1="600" y1="300" x2="520" y2="170"/>
+    <line x1="600" y1="300" x2="700" y2="190"/>
+    <line x1="600" y1="300" x2="510" y2="410"/>
+    <line x1="600" y1="300" x2="705" y2="430"/>
+    <line x1="520" y1="170" x2="700" y2="190" stroke-opacity="0.15"/>
+    <line x1="510" y1="410" x2="705" y2="430" stroke-opacity="0.15"/>
+    <circle cx="600" cy="300" r="22" stroke-opacity="0.5"/>
+    <circle cx="600" cy="300" r="7" fill="#d4a847" fill-opacity="0.85"/>
+    <circle cx="520" cy="170" r="5" fill="#d4a847" fill-opacity="0.55"/>
+    <circle cx="700" cy="190" r="5" fill="#d4a847" fill-opacity="0.55"/>
+    <circle cx="510" cy="410" r="5" fill="#d4a847" fill-opacity="0.55"/>
+    <circle cx="705" cy="430" r="5" fill="#d4a847" fill-opacity="0.55"/>
+  </g>
+  <text x="40" y="78" font-family="'JetBrains Mono', monospace" font-size="22" letter-spacing="4" fill="#888a82">SI / 20</text>
+  <text x="760" y="78" font-family="'JetBrains Mono', monospace" font-size="14" fill="#888a82" text-anchor="end">2024</text>
+  <text x="40" y="118" font-family="Inter, sans-serif" font-size="13" letter-spacing="3" fill="#888a82">FINTECH · OPEN BANKING</text>
+  <text x="40" y="360" font-family="Fraunces, Georgia, serif" font-size="130" font-style="italic" font-weight="500" fill="#d4a847">APIs</text>
+  <text x="40" y="425" font-family="Fraunces, Georgia, serif" font-size="30" fill="#f0ede4">Open banking for financial inclusion</text>
+  <line x1="40" y1="540" x2="500" y2="540" stroke="#d4a847" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="40" y="568" font-family="Inter, sans-serif" font-size="13" letter-spacing="1" fill="#aaa8a0">Stripe · M-Pesa · Cred &amp; Slice</text>
+</svg>

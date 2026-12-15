@@ -290,6 +290,24 @@ export const DATA: ProjectItem[] = [
     tags: ["Applied AI", "Insurtech", "Algorithmic bias", "AI governance", "Fintech"],
   },
   {
+    kind: "si",
+    num: "SI / 20",
+    cat: "ai",
+    title: "Fintech · Open Banking & APIs for Financial Inclusion",
+    org: "Fintech research report · Banking APIs, regulation & strategy",
+    year: "2024",
+    thumb: "/assets/media/stats/fintech-apis.svg",
+    desc: "Research report on how APIs and open banking are reshaping financial services and widening financial inclusion. Case examples across Stripe (seven-line payments integration), M-Pesa (API-powered mobile banking for the unbanked) and Cred / Slice (digital wallets and micro-credit). SWOT of API-based banking, then a stakeholder matrix mapping objectives, risks and mitigations for banks, fintechs and regulators — from MFA and product differentiation to regulatory sandboxes, regtech, and GDPR / PSD2-style data-protection frameworks.",
+    extras: [
+      { label: "Case examples", text: "Stripe, M-Pesa, and Cred / Slice — how API-first design drives adoption and reaches the unbanked." },
+      { label: "SWOT", text: "Accessibility and speed vs cybersecurity risk, the digital divide, and regulatory loopholes." },
+      { label: "Stakeholder matrix", text: "Objectives, risks, and mitigations for banks, fintechs, and regulators." },
+      { label: "Regulation", text: "PSD2, GDPR, sandboxes, and regtech as the levers for secure, competitive open banking." },
+    ],
+    links: [{ href: "/assets/fintech-open-banking-report.pdf", label: "View the report" }],
+    tags: ["Fintech", "Open banking", "APIs", "Financial inclusion", "Regulation"],
+  },
+  {
     kind: "ex",
     num: "EX / 01",
     cat: "experience",
@@ -374,7 +392,7 @@ export const TICKER_ITEMS: [string, string, string][] = [
   ["Sharpe lift", "18%", "quant book"],
   ["Risk cut", "55%", "jet-fuel hedge"],
   ["CSL outperf", "5%", "vs consensus"],
-  ["Projects", "19", "selected work"],
+  ["Projects", "20", "selected work"],
   ["Cycle time", "-50%", "Afterprime ops"],
   ["Roles", "7", "industry tenures"],
 ];

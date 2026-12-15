@@ -57,7 +57,7 @@ export default function Hero() {
           </div>
           <div>
             <div className="k">Track record</div>
-            <div className="v">19 projects</div>
+            <div className="v">20 projects</div>
             <div className="s">7 roles</div>
           </div>
         </div>
